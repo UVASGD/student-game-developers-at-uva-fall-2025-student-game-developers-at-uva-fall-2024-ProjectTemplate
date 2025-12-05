@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba1eacb161382ef45bfedc75e00720a8, type: 3}
+  m_Name: Martian Mine
+  m_EditorClassIdentifier: 
+  name: Money Mine
+  buildingPrefab: {fileID: 6842611585933196300, guid: 86558674cb2cdd443baf3ba7bfcf5d2f, type: 3}
+  moneyCost: 30
+  description: Generates extra income each round, but far less on the home planet
+  buildingSprite: {fileID: 21300000, guid: 9de6976ffa54ee9458348502900bb51f, type: 3}
+  turretSprite: {fileID: 0}
